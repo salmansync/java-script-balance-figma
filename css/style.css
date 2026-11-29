@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background: #F4F5F7;
+}
+
+/* Login Part Start */
+.loginPart {
+  margin: 0 auto;
+  width: 402px;
+  height: 100vh;
+  background: #F4F5F7;
+  position: relative;
+}
+
+.loginPart img {
+  display: block;
+  margin: 0 auto;
+  padding-top: 120px;
+}
+
+.loginMain {
+  background: #fff;
+  width: 402px;
+  height: 430px;
+  position: absolute;
+  top: 30%;
+  border-radius: 24px;
+  padding: 34px;
+}
+
+.loginMain h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.loginMain input {
+  background: #F4F5F7;
+  width: 338px;
+  border-radius: 32px;
+  padding: 20px 16px;
+  border: none;
+  margin: 12px 0;
+}
+
+.loginMain button {
+  display: block;
+  color: #fff;
+  background: #0874F2;
+  width: 338px;
+  border-radius: 32px;
+  padding: 20px 14px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.errorLogin {
+  background: red;
+  color: #fff;
+  border-radius: 5px;
+  text-align: center;
+  width: 100%;
+  padding: 5px 10px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+/* Login Part End */
+
+
+/* Dashboard Part Start */
+.dashPart {
+  margin: 0 auto;
+  margin-top: 30px;
+  width: 402px;
+  min-height: 100vh;
+  background: #F4F5F7;
+}
+
+/* Top Part Start */
+.topPart {
+  background: #fff;
+  width: 402px;
+  padding: 24px 20px;
+  border-radius: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #F4F5F7;
+}
+
+.balancePart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.balancePart h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #080808;
+}
+
+.balancePart p {
+  font-size: 14px;
+  color: #666;
+}
+
+.deshPartText {
+  margin-top: 24px;
+}
+
+.deshPartText h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.deshPartText p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Middle Card Part Start */
+.actionPart {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.actionBtn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 12px;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  background: #fff;
+  color: #666;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.actionBtn img {
+  width: 28px;
+  height: 28px;
+}
+
+.actionBtn:hover {
+  border-color: #0874F2;
+  background: #F0F7FF;
+  color: #0874F2;
+  font-weight: 600;
+}
+
+/* Middle Card Part End */
+
+/* Bottom Part Start */
+.bottomPart {
+  margin-top: 16px;
+  width: 402px;
+}
+
+.addMoneyPart,
+.cashoutPart {
+  width: 402px;
+}
+
+.partTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding-left: 4px;
+  color: #080808;
+}
+
+.formBox {
+  background: #fff;
+  width: 402px;
+  border-radius: 24px;
+  padding: 24px 20px;
+}
+
+.formBox label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #080808;
+  margin-bottom: 10px;
+}
+
+.formBox input,
+.formBox select {
+  background: #F4F5F7;
+  width: 100%;
+  border-radius: 32px;
+  padding: 16px 20px;
+  border: none;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #333;
+}
+
+.submitBtn {
+  display: block;
+  color: #fff;
+  background: #0874F2;
+  width: 100%;
+  border-radius: 32px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+/* Bottom Part End */
+
+/* Dashboard Part End */

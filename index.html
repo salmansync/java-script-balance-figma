@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS-Balance-ACC</title>
+  <!-- CSS Link Start -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- CSS Link End -->
+  <!-- Google Fonts Link Start -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <!-- Google Fonts Link End -->
+</head>
+
+<body>
+  <!-- Login Section -->
+  <div id="loginPart" class="loginPart">
+    <img src="img/mainLogo.png" alt="mainLogo">
+    <div class="loginMain">
+      <h3>Mobile Number</h3>
+      <input id="mobileNumber" type="text" placeholder="Enter your number (00000)">
+      <h3>4 Digit Pin</h3>
+      <input id="pin" type="text" placeholder="Enter 4 Digit Pin (1234)">
+      <button id="loginBtn">Login</button>
+      <div id="errorLogin" class="errorLogin" hidden>Wrong Info!</div>
+    </div>
+  </div>
+
+  <!-- Dashboard Section -->
+  <div id="dashPart" class="dashPart" hidden>
+    <!-- Top Section -->
+    <div class="topPart">
+      <div class="header">
+        <div class="balancePart">
+          <img src="img/smallLogo.png" alt="smallLogo">
+          <div>
+            <h2 id="currentBalance">45000</h2>
+            <p>Available Balance</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="deshPartText">
+        <h2>Welcome to Payooo!</h2>
+        <p>Enjoy easy and convenient financial services with us. Cashout charge is low and</p>
+      </div>
+
+      <!-- Middle Action Cards -->
+      <div class="actionPart">
+        <button id="addMoneyBtn" class="actionBtn">
+          <img src="img/wallet.png" alt="Add Money">
+          <span>Add Money</span>
+        </button>
+
+        <button id="cashOutBtn" class="actionBtn">
+          <img src="img/send.png" alt="Cashout">
+          <span>Cashout</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottomPart">
+      <!-- Add Money Section -->
+      <div id="addMoneyPart" class="addMoneyPart" hidden>
+        <h3 class="partTitle">Add Money</h3>
+        <div class="formBox">
+          <label>Amount to Add</label>
+          <input id="addAmount" type="number" placeholder="Add Amount to add">
+
+          <label>Pin Number</label>
+          <input id="addPin" type="password" placeholder="Enter 4 digit pin number (1234)">
+
+          <button id="addBtn" class="submitBtn">Add Money</button>
+          <div id="addMsg1" class="errorLogin" hidden>Wrong Pin!</div>
+          <div id="addMsg2" class="errorLogin" hidden>Please insert a valid amount!</div>
+
+        </div>
+      </div>
+
+      <!-- Cashout Section -->
+      <div id="cashoutPart" class="cashoutPart" hidden>
+        <h3 class="partTitle">Cash Out</h3>
+        <div class="formBox">
+
+          <label>Amount</label>
+          <input id="cashoutAmount" type="number" placeholder="Enter amount to withdraw ">
+
+          <label>Pin Number</label>
+          <input id="cashoutPin" type="password" placeholder="Enter 4 digit pin number (1234)">
+
+          <button id="outBtn" class="submitBtn">Cash Out</button>
+          <div id="cashoutMsg1" class="errorLogin" hidden>Wrong Pin!</div>
+          <div id="cashoutMsg2" class="errorLogin" hidden>Please insert a valid amount!</div>
+          <div id="cashoutMsg3" class="errorLogin" hidden>Insufficient balance in your account!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Link Start -->
+  <script src="js/script.js"></script>
+  <!-- JS Link End -->
+</body>
+
+</html>
